@@ -1,29 +1,76 @@
-- title: "Global Identifiability of L1-based Dictionary Learning via Matrix Volume Optimization"
-  url: "https://proceedings.neurips.cc/paper_files/paper/2023/file/717b9fd2ede6b8a9971a296d5179df89-Paper-Conference.pdf"
+- id: in-context-dictionary-learning
+  title: "Training Selects Among Behaviorally Equivalent Computations in In-Context Dictionary Learning"
   author_list:
     - "Jingzhou Hu"
-    - "Kejun Huang"
-  venue: "NeurIPS"
-  year: 2023
-  contribution: "Establishes global identifiability guarantees for L1-based dictionary learning via a matrix-volume formulation."
-  image: "/assets/img/papers/DL.webp"
+  venue: "ICLR"
+  year: 2027
+  status: "Accepted"
+  role: "Sole Author"
+  featured: true
+  image: "/assets/img/papers/computations.svg"
+  image_alt: "Two different computations produce the same sparse code from the same input."
+  context_title: "Why dictionary learning?"
+  context: |
+    Researchers use [sparse autoencoders (SAEs)](https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html) to learn dictionaries of features from LLM activations. Here, the Transformer itself learns to solve a dictionary learning task.
 
-- title: "Identifiable Bounded Component Analysis via Minimum Volume Enclosing Parallelotope"
-  url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11110040/pdf/nihms-1986153.pdf"
+    In my [earlier work](/publications/#dictionary-learning), I asked when the data determine the dictionary. Now I ask whether a correct sparse code tells us how the Transformer computed it.
+
+- id: batch-evidence-acquisition
+  title: "Batch Active Evidence Acquisition via Submodular Utility Coverage across Hypotheses"
   author_list:
+    - "Osman Berke Guney"
     - "Jingzhou Hu"
-    - "Kejun Huang"
-  venue: "ICASSP"
-  year: 2023
-  contribution: "Introduces a minimum-volume enclosing parallelotope view for identifiable bounded component analysis."
-  image: "/assets/img/papers/RealBCA.webp"
+    - "Aixin Li"
+    - "Vijaya B Kolachalama"
+    - "Manjuan Duan"
+  venue: "ICLR"
+  year: 2027
+  status: "Accepted"
+  role: "Corresponding Author"
+  featured: true
+  mentoring_note: "I mentored the first author during their Applied Scientist internship."
+  image: "/assets/img/papers/batch-evidence.svg"
+  image_alt: "A batch of two observations covers different groups of hypotheses."
+  context_title: "How does this relate to action planning?"
+  context: |
+    Sometimes an agent must choose several actions before it receives any feedback. We study this problem through active feature acquisition. Each action reveals the value of one feature.
 
-- title: "Complex Bounded Component Analysis: Identifiability and Algorithm"
+- id: complex-bounded-components
+  title: "Complex Bounded Component Analysis: Identifiability and Algorithm"
   url: "https://par.nsf.gov/servlets/purl/10573122"
   author_list:
     - "Jingzhou Hu"
     - "Kejun Huang"
   venue: "ICASSP"
   year: 2024
-  contribution: "Provides identifiability analysis and an efficient algorithm for complex-valued bounded component analysis."
-  image: "/assets/img/papers/ComplexBCA.webp"
+  role: "First Author"
+  contribution: "We give conditions and an algorithm for separating complex signals using bounds on their magnitudes. We do not need separate bounds on the real and imaginary parts."
+  image: "/assets/img/papers/complex-components.svg"
+  image_alt: "A disk in the complex plane bounds the magnitude of a source while allowing any phase."
+
+- id: dictionary-learning
+  title: "Global Identifiability of ℓ₁-based Dictionary Learning via Matrix Volume Optimization"
+  url: "https://proceedings.neurips.cc/paper_files/paper/2023/file/717b9fd2ede6b8a9971a296d5179df89-Paper-Conference.pdf"
+  author_list:
+    - "Jingzhou Hu"
+    - "Kejun Huang"
+  venue: "NeurIPS"
+  year: 2023
+  role: "First Author"
+  featured: true
+  contribution: "We give geometric conditions under which every global minimizer of our volume objective recovers the dictionary and sparse codes up to permutation and scaling."
+  image: "/assets/img/papers/dictionary-geometry.svg"
+  image_alt: "A polytope lies inside the cube and touches the unit ball only at the coordinate axes."
+
+- id: bounded-components
+  title: "Identifiable Bounded Component Analysis via Minimum Volume Enclosing Parallelotope"
+  url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11110040/pdf/nihms-1986153.pdf"
+  author_list:
+    - "Jingzhou Hu"
+    - "Kejun Huang"
+  venue: "ICASSP"
+  year: 2023
+  role: "First Author"
+  contribution: "We show when the smallest parallelotope enclosing the data reveals the original signals. This can work even without samples at every corner."
+  image: "/assets/img/papers/bounded-components.svg"
+  image_alt: "A tight parallelogram encloses a set of samples even though no sample lies at a corner."

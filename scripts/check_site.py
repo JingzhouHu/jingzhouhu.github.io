@@ -11,12 +11,25 @@ class Page(HTMLParser):
         super().__init__()
         self.links = []
         self.ids = set()
+        self.papers = []
+        self.errors = []
         self.feed(text)
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == "article" and "publication-card" in attrs.get("class", "").split():
+            paper_id = attrs.get("id", "")
+            if not paper_id or paper_id in self.ids:
+                self.errors.append(f"Missing or duplicate publication ID: {paper_id!r}")
+            self.papers.append(paper_id)
         if "id" in attrs:
             self.ids.add(attrs["id"])
+        if tag == "a" and "href" in attrs and not (attrs["href"] or "").strip():
+            self.errors.append("Empty link")
+            return
+        if tag == "img" and attrs.get("src", "").startswith("/assets/img/papers/"):
+            if not attrs.get("alt", "").strip():
+                self.errors.append(f"Missing image description: {attrs['src']}")
         for key in ("href", "src"):
             if key in attrs:
                 self.links.append(attrs[key])
@@ -29,7 +42,17 @@ for expected in ("index.html", "publications/index.html", "me/index.html", "me/p
     if root / expected not in pages:
         errors.append(f"Missing page: {expected}")
 
+home = pages.get(root / "index.html")
+archive = pages.get(root / "publications/index.html")
+if home and archive:
+    if not home.papers:
+        errors.append("No publications selected for the homepage")
+    for paper_id in home.papers:
+        if paper_id not in archive.papers:
+            errors.append(f"Selected paper missing from the publications page: {paper_id}")
+
 for path, page in pages.items():
+    errors.extend(f"{path.relative_to(root)}: {error}" for error in page.errors)
     for href in page.links:
         url = urlsplit(href)
         if url.scheme and url.scheme not in ("http", "https"):

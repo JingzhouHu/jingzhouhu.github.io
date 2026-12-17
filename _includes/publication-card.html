@@ -1,21 +1,34 @@
 {% assign pub = include.pub %}
 {% assign heading = include.heading | default: "h3" %}
-<article class="publication-card{% unless pub.image %} publication-card--text-only{% endunless %}">
+<article id="{{ pub.id | escape }}" class="publication-card{% unless pub.image %} publication-card--text-only{% endunless %}">
   {% if pub.image %}
-  <img src="{{ pub.image | relative_url }}" alt="{{ pub.image_alt | default: pub.title | escape }}" width="800" height="600" loading="lazy" decoding="async">
+  <img src="{{ pub.image | relative_url }}" alt="{{ pub.image_alt | default: pub.title | escape }}" width="320" height="224" loading="lazy" decoding="async">
   {% endif %}
   <div class="publication-card__content">
-    <p class="publication-meta"><span>{{ pub.venue | escape }}</span> · {{ pub.year }}</p>
-    <{{ heading }}><a href="{{ pub.url | escape }}">{{ pub.title | escape }}</a></{{ heading }}>
+    <p class="publication-meta">
+      <strong>{{ pub.venue | escape }} {{ pub.year }}</strong>
+      {% if pub.status %}<span>{{ pub.status | escape }}</span>{% endif %}
+      {% if pub.role %}<span>{{ pub.role | escape }}</span>{% endif %}
+    </p>
+    <{{ heading }}>{% if pub.url and pub.url != empty %}<a href="{{ pub.url | escape }}">{{ pub.title | escape }}</a>{% else %}{{ pub.title | escape }}{% endif %}</{{ heading }}>
     {% if pub.author_list %}
     <p class="publication-authors">{% for author in pub.author_list %}{% if author == site.author.name %}<strong>{{ author | escape }}</strong>{% else %}{{ author | escape }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
     {% elsif pub.authors %}<p class="publication-authors">{{ pub.authors | escape }}</p>{% endif %}
-    <p>{{ pub.contribution | escape }}</p>
-    <div class="publication-links" aria-label="Resources for {{ pub.title | escape }}">
-      <a href="{{ pub.url | escape }}">Paper</a>
-      {% if pub.code_url %}<a href="{{ pub.code_url | escape }}">Code</a>{% endif %}
-      {% if pub.project_url %}<a href="{{ pub.project_url | escape }}">Project</a>{% endif %}
-    </div>
+    {% if pub.contribution %}<p>{{ pub.contribution | escape }}</p>{% endif %}
+    {% if pub.mentoring_note %}<p class="mentoring-note">{{ pub.mentoring_note | escape }}</p>{% endif %}
+    {% if pub.context %}
+    <details class="publication-context">
+      <summary>{{ pub.context_title | escape }}</summary>
+      <div>{{ pub.context | markdownify }}</div>
+    </details>
+    {% endif %}
+    {% capture resources %}
+      {% if pub.url and pub.url != empty %}<a href="{{ pub.url | escape }}">Paper <span class="outward" aria-hidden="true">→</span></a>{% endif %}
+      {% if pub.code_url and pub.code_url != empty %}<a href="{{ pub.code_url | escape }}">Code <span class="outward" aria-hidden="true">→</span></a>{% endif %}
+      {% if pub.project_url and pub.project_url != empty %}<a href="{{ pub.project_url | escape }}">Project <span class="outward" aria-hidden="true">→</span></a>{% endif %}
+    {% endcapture %}
+    {% assign resources = resources | strip %}
+    {% unless resources == empty %}<div class="publication-links">{{ resources }}</div>{% endunless %}
     {% if pub.bibtex %}
     <details class="publication-citation">
       <summary>BibTeX</summary>

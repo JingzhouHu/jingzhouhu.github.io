@@ -12,7 +12,7 @@ locale                   : "en-US"
 title                    : "Jingzhou Hu"
 title_separator          : "-"
 name                     : "Jingzhou Hu"
-description              : "Machine learning researcher focusing on representation learning, optimization, adaptive decision-making, and large language model systems."
+description              : "Jingzhou Hu studies identifiability in representation learning and the interpretability and reliability of AI systems."
 
 # GitHub Pages (user site)
 url                      : "https://jingzhouhu.github.io"
@@ -68,7 +68,7 @@ analytics:
 author:
   name             : "Jingzhou Hu"
   avatar           : "Hu.png"
-  bio              : "Applied Scientist at Amazon, Ph.D."
+  bio              : "Applied Scientist at Amazon"
   location         : "United States"
   googlescholar    : "https://scholar.google.com/citations?user=T6FpaqMAAAAJ&hl=en"
   github           :

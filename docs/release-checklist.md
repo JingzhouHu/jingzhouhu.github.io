@@ -4,10 +4,10 @@ The visual foundation is ready to publish independently of future research annou
 
 ## Add the research update
 
-- Add accepted papers or public preprints to `_data/selected_publications.yml` and choose their display order.
-- Verify title, author order, venue, year, public paper URL, and publication status. Do not label an unaccepted paper as accepted.
+- Add only work cleared for public display to `_data/selected_publications.yml`. Choose a stable ID and use `featured: true` for homepage selections.
+- Verify the title, author order, role, venue, year, and status. For accepted work without a final link, omit `url` and check that both pages display a plain title.
 - Add available `code_url`, `project_url`, and `bibtex` fields. Do not publish empty or speculative links.
-- Write one concrete contribution sentence per paper, with a figure that remains readable at thumbnail size.
+- Check contribution text and research notes against public materials. Inspect each figure and its alt text at thumbnail size.
 - Update the biography and research focus only where the public work supports the change.
 - Keep unpublished drafts unpublished. Complete `_pages/more.md` before setting `published: true`; remove `sitemap: false` when the page is ready to be indexed.
 

@@ -23,14 +23,13 @@ layout: compress
         <a class="image avatar" href="{{ '/' | relative_url }}" aria-label="Jingzhou Hu home"><img src="{{ '/images/Hu.png' | relative_url }}" alt="Jingzhou Hu" width="450" height="540" fetchpriority="high" decoding="async"></a>
         <div class="identity-copy">
           <h1><a href="{{ '/' | relative_url }}">{{ site.author.name | escape }}</a></h1>
-          <p class="position">Applied Scientist<br><span>Amazon</span></p>
-          <p class="education">Ph.D. in Computer Science<br>University of Florida</p>
+          <p class="position">{{ site.author.bio | escape }}</p>
           <div class="profile-links" aria-label="Research and professional profiles">{% include profile-links.html %}</div>
         </div>
         <nav class="section-nav" aria-label="Main navigation">
           <a href="{{ '/' | relative_url }}#about">About</a>
-          <a href="{{ '/' | relative_url }}#publications">Publications</a>
           <a href="{{ '/' | relative_url }}#research">Research</a>
+          <a href="{{ '/' | relative_url }}#publications">Publications</a>
           <a href="{{ '/' | relative_url }}#service">Service</a>
         </nav>
       </header>

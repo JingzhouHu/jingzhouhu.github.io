@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 224" role="img" aria-labelledby="title desc" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title id="title">Batch evidence selection</title>
+  <desc id="desc">Two selected observations cover partially overlapping sets of hypotheses. Faint paths denote alternatives.</desc>
+  <defs><linearGradient id="both"><stop offset="50%" stop-color="#275DB9"/><stop offset="50%" stop-color="#07847E"/></linearGradient></defs>
+  <text x="70" y="28" fill="#173D69" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="19">Evidence</text>
+  <text x="240" y="28" fill="#173D69" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="19">Hypotheses</text>
+  <path d="M86 101 C145 101 158 53 225 53" fill="none" stroke="#809DBB" stroke-width="2.1" opacity="0.58" stroke-dasharray="5 6"/>
+  <path d="M86 101 C145 101 158 121 225 121" fill="none" stroke="#809DBB" stroke-width="2.1" opacity="0.58" stroke-dasharray="5 6"/>
+  <path d="M86 187 C145 187 158 87 225 87" fill="none" stroke="#809DBB" stroke-width="2.1" opacity="0.58" stroke-dasharray="5 6"/>
+  <path d="M86 187 C145 187 158 155 225 155" fill="none" stroke="#809DBB" stroke-width="2.1" opacity="0.58" stroke-dasharray="5 6"/>
+  <path d="M86 58 C150 58 157 53 226 53" fill="none" stroke="#275DB9" stroke-width="3.3"/>
+  <path d="M86 58 C150 58 157 87 226 87" fill="none" stroke="#275DB9" stroke-width="3.3"/>
+  <path d="M86 58 C150 58 157 121 226 121" fill="none" stroke="#275DB9" stroke-width="3.3"/>
+  <path d="M86 144 C150 144 157 121 226 121" fill="none" stroke="#07847E" stroke-width="3.3"/>
+  <path d="M86 144 C150 144 157 155 226 155" fill="none" stroke="#07847E" stroke-width="3.3"/>
+  <path d="M86 144 C150 144 157 189 226 189" fill="none" stroke="#07847E" stroke-width="3.3"/>
+  <rect x="54" y="43" width="32" height="30" rx="6" fill="#275DB9" stroke="#275DB9" stroke-width="2.5"/>
+  <path d="M62 58l6 6 11-13" fill="none" stroke="#FFFFFF" stroke-width="3.8"/>
+  <rect x="54" y="86" width="32" height="30" rx="6" fill="#FFFFFF" stroke="#809DBB" stroke-width="2.5"/>
+  <rect x="54" y="129" width="32" height="30" rx="6" fill="#07847E" stroke="#07847E" stroke-width="2.5"/>
+  <path d="M62 144l6 6 11-13" fill="none" stroke="#FFFFFF" stroke-width="3.8"/>
+  <rect x="54" y="172" width="32" height="30" rx="6" fill="#FFFFFF" stroke="#809DBB" stroke-width="2.5"/>
+  <circle cx="240" cy="53" r="12" fill="#FFFFFF" stroke="#275DB9" stroke-width="2.6"/>
+  <circle cx="240" cy="53" r="7.4" fill="#275DB9"/>
+  <circle cx="240" cy="87" r="12" fill="#FFFFFF" stroke="#275DB9" stroke-width="2.6"/>
+  <circle cx="240" cy="87" r="7.4" fill="#275DB9"/>
+  <circle cx="240" cy="121" r="12" fill="#FFFFFF" stroke="url(#both)" stroke-width="2.6"/>
+  <circle cx="240" cy="121" r="7.4" fill="url(#both)"/>
+  <circle cx="240" cy="155" r="12" fill="#FFFFFF" stroke="#07847E" stroke-width="2.6"/>
+  <circle cx="240" cy="155" r="7.4" fill="#07847E"/>
+  <circle cx="240" cy="189" r="12" fill="#FFFFFF" stroke="#07847E" stroke-width="2.6"/>
+  <circle cx="240" cy="189" r="7.4" fill="#07847E"/>
+</svg>

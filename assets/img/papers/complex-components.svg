@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 224" role="img" aria-labelledby="title desc" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title id="title">Magnitude bounds in the complex plane</title>
+  <desc id="desc">A complex source can have any phase. The disk constrains its magnitude.</desc>
+  <circle cx="154" cy="112" r="81" fill="#E6F2FE" stroke="#275DB9" stroke-width="2.8"/>
+  <path d="M43 112 267 112" fill="none" stroke="#173D69" stroke-width="1.8"/>
+  <path d="M258 107l9 5-9 5" fill="none" stroke="#173D69" stroke-width="3"/>
+  <path d="M154 210V10 m-5 9 5-9 5 9" fill="none" stroke="#173D69" stroke-width="1.85"/>
+  <text x="286" y="119" fill="#173D69" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="19">Re</text>
+  <text x="179" y="24" fill="#173D69" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="19">Im</text>
+  <circle cx="209.28" cy="151.66" r="2.67" fill="#275DB9" opacity="0.48"/>
+  <circle cx="124.46" cy="69.95" r="2.9" fill="#275DB9" opacity="0.48"/>
+  <circle cx="125.13" cy="124.14" r="2.87" fill="#275DB9" opacity="0.48"/>
+  <circle cx="210.23" cy="150.83" r="3.15" fill="#275DB9" opacity="0.48"/>
+  <circle cx="203.53" cy="143.21" r="2.98" fill="#275DB9" opacity="0.48"/>
+  <circle cx="127.16" cy="86.62" r="2.33" fill="#275DB9" opacity="0.48"/>
+  <circle cx="126.27" cy="44.59" r="2.83" fill="#275DB9" opacity="0.48"/>
+  <circle cx="94.14" cy="128.02" r="1.99" fill="#275DB9" opacity="0.48"/>
+  <circle cx="90.61" cy="125.86" r="2.39" fill="#275DB9" opacity="0.48"/>
+  <circle cx="125.3" cy="54.43" r="2.01" fill="#275DB9" opacity="0.48"/>
+  <circle cx="195.07" cy="85.74" r="2.84" fill="#275DB9" opacity="0.48"/>
+  <circle cx="201.01" cy="132.44" r="1.84" fill="#275DB9" opacity="0.48"/>
+  <circle cx="99.42" cy="107.82" r="2.07" fill="#275DB9" opacity="0.48"/>
+  <circle cx="129.14" cy="155.52" r="2.16" fill="#275DB9" opacity="0.48"/>
+  <circle cx="119.76" cy="47.29" r="1.81" fill="#275DB9" opacity="0.48"/>
+  <circle cx="123.89" cy="75.74" r="2.1" fill="#275DB9" opacity="0.48"/>
+  <circle cx="113.85" cy="93.86" r="3.18" fill="#275DB9" opacity="0.48"/>
+  <circle cx="183.12" cy="64.59" r="2.71" fill="#275DB9" opacity="0.48"/>
+  <circle cx="179.13" cy="150.07" r="2.49" fill="#275DB9" opacity="0.48"/>
+  <circle cx="196.53" cy="166.96" r="2.14" fill="#275DB9" opacity="0.48"/>
+  <circle cx="88.84" cy="127.86" r="2.39" fill="#275DB9" opacity="0.48"/>
+  <circle cx="124.59" cy="168.3" r="3.26" fill="#275DB9" opacity="0.48"/>
+  <circle cx="93.48" cy="133.31" r="2.33" fill="#275DB9" opacity="0.48"/>
+  <circle cx="148.52" cy="160.92" r="2.55" fill="#275DB9" opacity="0.48"/>
+  <circle cx="122.89" cy="74.8" r="2" fill="#275DB9" opacity="0.48"/>
+  <circle cx="162.97" cy="53.76" r="2.18" fill="#275DB9" opacity="0.48"/>
+  <circle cx="219.7" cy="92.5" r="2.23" fill="#275DB9" opacity="0.48"/>
+  <circle cx="210.22" cy="135.85" r="2.38" fill="#275DB9" opacity="0.48"/>
+  <circle cx="204.08" cy="163.29" r="2.28" fill="#275DB9" opacity="0.48"/>
+  <circle cx="198.09" cy="67.45" r="3.06" fill="#275DB9" opacity="0.48"/>
+  <circle cx="101.3" cy="154.77" r="2.42" fill="#275DB9" opacity="0.48"/>
+  <circle cx="119.82" cy="143.23" r="2.41" fill="#275DB9" opacity="0.48"/>
+  <circle cx="116.07" cy="76.24" r="2.4" fill="#275DB9" opacity="0.48"/>
+  <circle cx="168.51" cy="150.63" r="2.11" fill="#275DB9" opacity="0.48"/>
+  <circle cx="120.43" cy="116.83" r="3.05" fill="#275DB9" opacity="0.48"/>
+  <circle cx="202.43" cy="161.34" r="2.34" fill="#275DB9" opacity="0.48"/>
+  <circle cx="149.34" cy="160.18" r="2.01" fill="#275DB9" opacity="0.48"/>
+  <circle cx="200.08" cy="164.08" r="2.12" fill="#275DB9" opacity="0.48"/>
+  <circle cx="177.21" cy="133.85" r="2.26" fill="#275DB9" opacity="0.48"/>
+  <circle cx="187.93" cy="56.04" r="2.24" fill="#275DB9" opacity="0.48"/>
+  <circle cx="169.47" cy="72.88" r="2.27" fill="#275DB9" opacity="0.48"/>
+  <circle cx="193.77" cy="158.76" r="1.95" fill="#275DB9" opacity="0.48"/>
+  <circle cx="130.73" cy="165.78" r="2.47" fill="#275DB9" opacity="0.48"/>
+  <circle cx="91.87" cy="122.87" r="3" fill="#275DB9" opacity="0.48"/>
+  <circle cx="92.9" cy="99.26" r="2.38" fill="#275DB9" opacity="0.48"/>
+  <circle cx="104.27" cy="82.53" r="2.87" fill="#275DB9" opacity="0.48"/>
+  <circle cx="141.07" cy="40.57" r="2.54" fill="#275DB9" opacity="0.48"/>
+  <circle cx="193.7" cy="162.85" r="3.23" fill="#275DB9" opacity="0.48"/>
+  <circle cx="131.76" cy="161.22" r="2.41" fill="#275DB9" opacity="0.48"/>
+  <circle cx="101.92" cy="153.82" r="3.06" fill="#275DB9" opacity="0.48"/>
+  <circle cx="177.77" cy="86.91" r="1.96" fill="#275DB9" opacity="0.48"/>
+  <circle cx="183.48" cy="94.75" r="1.81" fill="#275DB9" opacity="0.48"/>
+  <circle cx="129.57" cy="168.68" r="3.25" fill="#275DB9" opacity="0.48"/>
+  <path d="M154 112L178 112A24 24 0 0 0 170.97 95.03Z" fill="#DCF3EF" stroke="#07847E" stroke-width="2.1"/>
+  <path d="M154 112 211.28 54.72" fill="none" stroke="#07847E" stroke-width="3.7"/>
+  <circle cx="211.28" cy="54.72" r="5.7" fill="#D77836" stroke="#FFFFFF" stroke-width="1.6"/>
+  <text x="235" y="52" fill="#173D69" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="26">s</text>
+  <circle cx="154" cy="112" r="3.4" fill="#173D69"/>
+</svg>

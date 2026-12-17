@@ -1,5 +1,9 @@
+{% assign papers = site.data.selected_publications %}
+{% if include.featured_only %}
+  {% assign papers = papers | where: "featured", true %}
+{% endif %}
 <div class="publication-grid">
-{% for pub in site.data.selected_publications %}
-  {% include publication-card.html pub=pub heading=include.heading %}
-{% endfor %}
+  {% for pub in papers %}
+    {% include publication-card.html pub=pub heading=include.heading %}
+  {% endfor %}
 </div>

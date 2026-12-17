@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 224" role="img" aria-labelledby="title desc" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title id="title">One input, two computations, one sparse code</title>
+  <desc id="desc">The upper and lower paths compute the same output from the same input.</desc>
+  <path d="M46 112C82 112 64 51 102 51M219 51C252 51 240 112 273 112" fill="none" stroke="#275DB9" stroke-width="3.4"/>
+  <path d="M103 51 119 33" fill="none" stroke="#275DB9" stroke-width="2.1"/>
+  <path d="M103 51 119 51" fill="none" stroke="#275DB9" stroke-width="2.1"/>
+  <path d="M103 51 119 69" fill="none" stroke="#275DB9" stroke-width="2.1"/>
+  <path d="M202 42 220 51" fill="none" stroke="#275DB9" stroke-width="2.1"/>
+  <path d="M202 60 220 51" fill="none" stroke="#275DB9" stroke-width="2.1"/>
+  <path d="M94 46l9 5-9 5" fill="none" stroke="#275DB9" stroke-width="3"/>
+  <path d="M220 46l9 5-9 5" fill="none" stroke="#275DB9" stroke-width="3"/>
+  <path d="M46 112C82 112 64 171 102 171H219C252 171 240 112 273 112" fill="none" stroke="#07847E" stroke-width="3.4"/>
+  <path d="M94 166l9 5-9 5" fill="none" stroke="#07847E" stroke-width="3"/>
+  <path d="M212 166l9 5-9 5" fill="none" stroke="#07847E" stroke-width="3"/>
+  <path d="M119 33 160 33" fill="none" stroke="#275DB9" stroke-width="1.65" opacity="0.68"/>
+  <path d="M119 33 160 51" fill="none" stroke="#275DB9" stroke-width="1.65" opacity="0.68"/>
+  <path d="M119 33 160 69" fill="none" stroke="#275DB9" stroke-width="1.65" opacity="0.68"/>
+  <path d="M160 33 202 42" fill="none" stroke="#275DB9" stroke-width="1.65" opacity="0.68"/>
+  <path d="M160 33 202 60" fill="none" stroke="#275DB9" stroke-width="1.65" opacity="0.68"/>
+  <path d="M119 51 160 33" fill="none" stroke="#275DB9" stroke-width="1.65" opacity="0.68"/>
+  <path d="M119 51 160 51" fill="none" stroke="#275DB9" stroke-width="1.65" opacity="0.68"/>
+  <path d="M119 51 160 69" fill="none" stroke="#275DB9" stroke-width="1.65" opacity="0.68"/>
+  <path d="M160 51 202 42" fill="none" stroke="#275DB9" stroke-width="1.65" opacity="0.68"/>
+  <path d="M160 51 202 60" fill="none" stroke="#275DB9" stroke-width="1.65" opacity="0.68"/>
+  <path d="M119 69 160 33" fill="none" stroke="#275DB9" stroke-width="1.65" opacity="0.68"/>
+  <path d="M119 69 160 51" fill="none" stroke="#275DB9" stroke-width="1.65" opacity="0.68"/>
+  <path d="M119 69 160 69" fill="none" stroke="#275DB9" stroke-width="1.65" opacity="0.68"/>
+  <path d="M160 69 202 42" fill="none" stroke="#275DB9" stroke-width="1.65" opacity="0.68"/>
+  <path d="M160 69 202 60" fill="none" stroke="#275DB9" stroke-width="1.65" opacity="0.68"/>
+  <circle cx="119" cy="33" r="6.6" fill="#E6F0FD" stroke="#275DB9" stroke-width="2.2"/>
+  <circle cx="119" cy="51" r="6.6" fill="#E6F0FD" stroke="#275DB9" stroke-width="2.2"/>
+  <circle cx="119" cy="69" r="6.6" fill="#E6F0FD" stroke="#275DB9" stroke-width="2.2"/>
+  <circle cx="160" cy="33" r="6.6" fill="#E6F0FD" stroke="#275DB9" stroke-width="2.2"/>
+  <circle cx="160" cy="51" r="6.6" fill="#275DB9" stroke="#275DB9" stroke-width="2.2"/>
+  <circle cx="160" cy="69" r="6.6" fill="#E6F0FD" stroke="#275DB9" stroke-width="2.2"/>
+  <circle cx="202" cy="42" r="6.6" fill="#275DB9" stroke="#275DB9" stroke-width="2.2"/>
+  <circle cx="202" cy="60" r="6.6" fill="#275DB9" stroke="#275DB9" stroke-width="2.2"/>
+  <circle cx="117" cy="171" r="11" fill="#FFFFFF" stroke="#07847E" stroke-width="2.6"/>
+  <circle cx="117" cy="171" r="5.4" fill="#07847E"/>
+  <circle cx="160" cy="171" r="11" fill="#FFFFFF" stroke="#07847E" stroke-width="2.6"/>
+  <circle cx="160" cy="171" r="5.4" fill="#07847E"/>
+  <circle cx="203" cy="171" r="11" fill="#FFFFFF" stroke="#07847E" stroke-width="2.6"/>
+  <circle cx="203" cy="171" r="5.4" fill="#07847E"/>
+  <path d="M117 158C117 128 202 128 203 158" fill="none" stroke="#07847E" stroke-width="2.4"/>
+  <path d="M199 152L203 158 206 151" fill="none" stroke="#07847E" stroke-width="2.4"/>
+  <path d="M117 184C117 211 202 211 203 184" fill="none" stroke="#07847E" stroke-width="2.4"/>
+  <path d="M199 190L203 184 206 191" fill="none" stroke="#07847E" stroke-width="2.4"/>
+  <rect x="18" y="58" width="28" height="108" rx="6" fill="#FFFFFF" stroke="#173D69" stroke-width="2.4"/>
+  <rect x="23" y="64" width="18" height="11" rx="1.8" fill="#9FBBEA"/>
+  <rect x="23" y="78" width="18" height="11" rx="1.8" fill="#275DB9"/>
+  <rect x="23" y="92" width="18" height="11" rx="1.8" fill="#6089CE"/>
+  <rect x="23" y="106" width="18" height="11" rx="1.8" fill="#07847E"/>
+  <rect x="23" y="120" width="18" height="11" rx="1.8" fill="#ADC6EE"/>
+  <rect x="23" y="134" width="18" height="11" rx="1.8" fill="#275DB9"/>
+  <rect x="23" y="148" width="18" height="11" rx="1.8" fill="#79B9B9"/>
+  <rect x="273" y="58" width="28" height="108" rx="6" fill="#FFFFFF" stroke="#173D69" stroke-width="2.4"/>
+  <rect x="278" y="64" width="18" height="11" rx="1.8" fill="#E5EAF1"/>
+  <rect x="278" y="78" width="18" height="11" rx="1.8" fill="#D77836"/>
+  <rect x="278" y="92" width="18" height="11" rx="1.8" fill="#E5EAF1"/>
+  <rect x="278" y="106" width="18" height="11" rx="1.8" fill="#E5EAF1"/>
+  <rect x="278" y="120" width="18" height="11" rx="1.8" fill="#D77836"/>
+  <rect x="278" y="134" width="18" height="11" rx="1.8" fill="#E5EAF1"/>
+  <rect x="278" y="148" width="18" height="11" rx="1.8" fill="#E5EAF1"/>
+  <text x="32" y="45" fill="#173D69" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="27">x</text>
+  <text x="287" y="45" fill="#173D69" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="27">s</text>
+</svg>

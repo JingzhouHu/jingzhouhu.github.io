@@ -1,39 +1,95 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 224" role="img" aria-labelledby="title desc" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<title id="title">Coverage across hypotheses</title>
-<desc id="desc">Colored regions show which hypotheses two selected observations cover. Orange dots mark shared coverage. Each check mark represents one selected observation. Gray dots show uncovered hypotheses. This is a schematic example.</desc>
-<defs>
-<linearGradient id="a" x1="0" y1="0" x2="0.8" y2="1"><stop offset="0%" stop-color="#B9D2FF" stop-opacity="1"/><stop offset="100%" stop-color="#E2EDFE" stop-opacity="1"/></linearGradient>
-<linearGradient id="b" x1="0" y1="0" x2="0.8" y2="1"><stop offset="0%" stop-color="#A8E6DB" stop-opacity="1"/><stop offset="100%" stop-color="#E5F8F4" stop-opacity="1"/></linearGradient>
-<clipPath id="a-clip"><circle cx="112" cy="99" r="73"/></clipPath>
-</defs>
-<circle cx="112" cy="99" r="73" fill="url(#a)" />
-<circle cx="208" cy="125" r="73" fill="url(#b)" />
-<circle cx="208" cy="125" r="73" fill="#6DADC7" clip-path="url(#a-clip)"/>
-<circle cx="112" cy="99" r="73" fill="none" stroke="#2350C6" stroke-width="3.3"/>
-<circle cx="208" cy="125" r="73" fill="none" stroke="#008B87" stroke-width="3.3"/>
-<circle cx="32" cy="32" r="4.3" fill="#C1CEDB" stroke="#FFFFFF" stroke-width="1.9"/>
-<circle cx="20" cy="117" r="4.3" fill="#C1CEDB" stroke="#FFFFFF" stroke-width="1.9"/>
-<circle cx="56" cy="171" r="4.3" fill="#C1CEDB" stroke="#FFFFFF" stroke-width="1.9"/>
-<circle cx="99" cy="192" r="4.3" fill="#C1CEDB" stroke="#FFFFFF" stroke-width="1.9"/>
-<circle cx="165" cy="31" r="4.3" fill="#C1CEDB" stroke="#FFFFFF" stroke-width="1.9"/>
-<circle cx="232" cy="33" r="4.3" fill="#C1CEDB" stroke="#FFFFFF" stroke-width="1.9"/>
-<circle cx="291" cy="76" r="4.3" fill="#C1CEDB" stroke="#FFFFFF" stroke-width="1.9"/>
-<circle cx="294" cy="191" r="4.3" fill="#C1CEDB" stroke="#FFFFFF" stroke-width="1.9"/>
-<circle cx="75" cy="78" r="5.8" fill="#2350C6" stroke="#FFFFFF" stroke-width="1.9"/>
-<circle cx="111" cy="54" r="5.8" fill="#2350C6" stroke="#FFFFFF" stroke-width="1.9"/>
-<circle cx="135" cy="86" r="5.8" fill="#2350C6" stroke="#FFFFFF" stroke-width="1.9"/>
-<circle cx="88" cy="116" r="5.8" fill="#2350C6" stroke="#FFFFFF" stroke-width="1.9"/>
-<circle cx="121" cy="141" r="5.8" fill="#2350C6" stroke="#FFFFFF" stroke-width="1.9"/>
-<circle cx="152" cy="117" r="7.4" fill="#F28A32" stroke="#FFFFFF" stroke-width="1.9"/>
-<circle cx="175" cy="98" r="7.4" fill="#F28A32" stroke="#FFFFFF" stroke-width="1.9"/>
-<circle cx="188" cy="146" r="5.8" fill="#008B87" stroke="#FFFFFF" stroke-width="1.9"/>
-<circle cx="223" cy="85" r="5.8" fill="#008B87" stroke="#FFFFFF" stroke-width="1.9"/>
-<circle cx="252" cy="109" r="5.8" fill="#008B87" stroke="#FFFFFF" stroke-width="1.9"/>
-<circle cx="225" cy="133" r="5.8" fill="#008B87" stroke="#FFFFFF" stroke-width="1.9"/>
-<circle cx="220" cy="167" r="5.8" fill="#008B87" stroke="#FFFFFF" stroke-width="1.9"/>
-<circle cx="257" cy="144" r="5.8" fill="#008B87" stroke="#FFFFFF" stroke-width="1.9"/>
-<rect x="43" y="35" width="30" height="30" rx="7" fill="#2350C6" stroke="#FFFFFF" stroke-width="3.2"/>
-<path d="M50.5 50l5.2 5.2 10-11.2" stroke="#FFFFFF" stroke-width="4.2" />
-<rect x="247" y="159" width="30" height="30" rx="7" fill="#008B87" stroke="#FFFFFF" stroke-width="3.2"/>
-<path d="M254.5 174l5.2 5.2 10-11.2" stroke="#FFFFFF" stroke-width="4.2" />
+  <title id="title">Action planning for evidence gathering</title>
+  <desc id="desc">The two checked actions cover partly overlapping groups of hypotheses. Orange dots show the hypotheses covered by both actions.</desc>
+  <defs>
+    <linearGradient id="blue" x2=".75" y2="1">
+      <stop stop-color="#4C81F0"/>
+      <stop offset="1" stop-color="#1A47AF"/>
+    </linearGradient>
+    <linearGradient id="teal" x2=".75" y2="1">
+      <stop stop-color="#12B8A7"/>
+      <stop offset="1" stop-color="#037472"/>
+    </linearGradient>
+    <linearGradient id="blue-set" x1="0" y1=".45" x2="1" y2=".85">
+      <stop stop-color="#B3CEFF"/>
+      <stop offset="1" stop-color="#E9F2FF"/>
+    </linearGradient>
+    <linearGradient id="teal-set" x1="0" y1=".45" x2="1" y2=".85">
+      <stop stop-color="#97DDD5"/>
+      <stop offset="1" stop-color="#E4F9F4"/>
+    </linearGradient>
+    <linearGradient id="blue-flow">
+      <stop stop-color="#2553C9"/>
+      <stop offset="1" stop-color="#97BDFA" stop-opacity=".4"/>
+    </linearGradient>
+    <linearGradient id="teal-flow">
+      <stop stop-color="#00857F"/>
+      <stop offset="1" stop-color="#89DAD1" stop-opacity=".4"/>
+    </linearGradient>
+    <clipPath id="overlap">
+      <ellipse cx="211" cy="90" rx="72" ry="52"/>
+    </clipPath>
+  </defs>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#233E65">
+    <text x="47" y="24">Actions</text>
+    <text x="223" y="24">Coverage</text>
+  </g>
+
+  <!-- Candidate actions and the two choices in the same batch. -->
+  <g stroke-width="3.6">
+    <path d="M55 90H94" stroke="#2353C9"/>
+    <path d="M55 162H94" stroke="#008980"/>
+  </g>
+  <g fill="#F1F5FB" stroke="#90A5C3" stroke-width="2.4">
+    <rect x="31" y="42" width="24" height="24" rx="5"/>
+    <rect x="31" y="78" width="24" height="24" rx="5" fill="#DCE9FF" stroke="#2353C9" stroke-width="3.2"/>
+    <rect x="31" y="114" width="24" height="24" rx="5"/>
+    <rect x="31" y="150" width="24" height="24" rx="5" fill="#C9F2EB" stroke="#008980" stroke-width="3.2"/>
+    <rect x="31" y="186" width="24" height="24" rx="5"/>
+  </g>
+  <circle cx="43" cy="90" r="5.1" fill="#2353C9"/>
+  <circle cx="43" cy="162" r="5.1" fill="#008980"/>
+
+  <!-- Each ribbon opens onto the hypotheses covered by one action. -->
+  <path d="M94 87C124 87 140 76 161 56V124C140 104 124 93 94 93Z" fill="url(#blue-flow)"/>
+  <path d="M94 159C134 159 157 148 185 128V196C157 176 134 165 94 165Z" fill="url(#teal-flow)"/>
+  <g stroke-width="2" opacity=".75">
+    <path d="M94 87C124 87 140 76 161 56M94 93C124 93 140 104 161 124" stroke="#2353C9"/>
+    <path d="M94 159C134 159 157 148 185 128M94 165C134 165 157 176 185 196" stroke="#008980"/>
+  </g>
+  <g stroke="#fff" stroke-width="1.5" opacity=".78">
+    <path d="M94 88.5C124 88.5 140 83 161 73M94 90H161M94 91.5C124 91.5 140 97 161 107"/>
+    <path d="M94 160.5C134 160.5 157 155 185 145M94 162H185M94 163.5C134 163.5 157 169 185 179"/>
+  </g>
+  <g stroke="#fff" stroke-width="2.6">
+    <circle cx="94" cy="90" r="16.5" fill="url(#blue)"/>
+    <circle cx="94" cy="162" r="16.5" fill="url(#teal)"/>
+    <path d="M86.5 90l5.3 5.2 10-10.5M86.5 162l5.3 5.2 10-10.5" stroke-width="4.2"/>
+  </g>
+
+  <!-- Shared coverage is the intersection of the two ellipses. -->
+  <ellipse cx="211" cy="90" rx="72" ry="52" fill="url(#blue-set)"/>
+  <ellipse cx="235" cy="162" rx="72" ry="52" fill="url(#teal-set)"/>
+  <ellipse cx="235" cy="162" rx="72" ry="52" clip-path="url(#overlap)" fill="#75B2CB"/>
+  <ellipse cx="211" cy="90" rx="72" ry="52" stroke="#2353C9" stroke-width="3.4"/>
+  <ellipse cx="235" cy="162" rx="72" ry="52" stroke="#008980" stroke-width="3.4"/>
+  <g stroke="#fff" stroke-width="2">
+    <g fill="#2353C9">
+      <circle cx="169" cy="90" r="7"/>
+      <circle cx="199" cy="66" r="7"/>
+      <circle cx="208" cy="97" r="7"/>
+      <circle cx="246" cy="80" r="7"/>
+    </g>
+    <g fill="#008980">
+      <circle cx="196" cy="163" r="7"/>
+      <circle cx="232" cy="185" r="7"/>
+      <circle cx="238" cy="154" r="7"/>
+      <circle cx="275" cy="162" r="7"/>
+    </g>
+    <g fill="#F38C30">
+      <circle cx="209" cy="127" r="7.3"/>
+      <circle cx="237" cy="125" r="7.3"/>
+    </g>
+  </g>
 </svg>

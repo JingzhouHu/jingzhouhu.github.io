@@ -30,10 +30,12 @@
   featured: true
   mentoring_note: "I mentored the first author during their Applied Scientist internship."
   image: "/assets/img/papers/batch-evidence.svg"
-  image_alt: "A batch of two observations covers different groups of hypotheses."
-  context_title: "How does this relate to action planning?"
+  image_alt: "Two of five candidate actions are selected together. Their coverage overlaps, and each action covers additional hypotheses."
+  context_title: "Action planning for evidence gathering"
   context: |
-    Sometimes an agent must choose several actions before it receives any feedback. We study this problem through active feature acquisition. Each action reveals the value of one feature.
+    How should we choose a set of actions that provide complementary evidence?
+
+    A doctor may choose which medical tests to order together. An AI agent may decide which tools to call in parallel. We study this problem through active feature acquisition, where each action reveals the value of one feature.
 
 - id: complex-bounded-components
   title: "Complex Bounded Component Analysis: Identifiability and Algorithm"

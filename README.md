@@ -21,11 +21,11 @@ The homepage navigation links to About, Research, Publications, and Service. A C
 
 Keep records in display order in `_data/selected_publications.yml`. The homepage shows only records with `featured: true`. The publications page lists every record. A stable, unique `id` lets readers link directly to a paper on either page.
 
-Include `id`, `title`, `venue`, `year`, and an ordered `author_list`. The template highlights the name in `site.author.name`. It also supports the legacy plain-text `authors` field. Use `role` for a confirmed author role and `mentoring_note` for a separate, public description of mentoring.
+Include `id`, `title`, `venue`, `year`, and an ordered `author_list`. The template highlights the name in `site.author.name`. It also supports the legacy plain-text `authors` field. Use `role` for a confirmed author role.
 
 For an accepted paper without a final link, set `status: "Accepted"` and omit `url`. When a final paper is available, add `url` to link the title and display the Paper link. Remove the status once the paper is published. Other resources are optional (`code_url`, `project_url`, and multiline `bibtex`).
 
-An optional `contribution` is always visible. For a short expandable note, provide both `context_title` and `context` (Markdown). Add a self-contained figure with `image` and `image_alt`. The current SVG figures use a 320 × 224 viewBox. Keep details legible at thumbnail size.
+Use `note` for a short italic observation about a paper or a mentoring experience. Use `contribution` for a regular summary. Both are optional and always visible when supplied. For expandable details, provide both `context_title` and `context` (Markdown). Add a self-contained figure with `image` and `image_alt`. The current SVG figures use a 320 × 224 viewBox. Keep details legible at thumbnail size.
 
 ## Local preview and checks
 

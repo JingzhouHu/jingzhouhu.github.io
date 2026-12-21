@@ -15,14 +15,14 @@
     <p class="publication-authors">{% for author in pub.author_list %}{% if author == site.author.name %}<strong>{{ author | escape }}</strong>{% else %}{{ author | escape }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
     {% elsif pub.authors %}<p class="publication-authors">{{ pub.authors | escape }}</p>{% endif %}
     {% if pub.contribution %}<p>{{ pub.contribution | escape }}</p>{% endif %}
-    {% if pub.mentoring_note %}<p class="mentoring-note">{{ pub.mentoring_note | escape }}</p>{% endif %}
-    {% if pub.context %}
-    <details class="publication-context">
-      <summary>{{ pub.context_title | escape }}</summary>
-      <div>{{ pub.context | markdownify }}</div>
-    </details>
-    {% endif %}
+    {% if pub.note %}<p class="publication-note">{{ pub.note | escape }}</p>{% endif %}
     {% capture resources %}
+      {% if pub.context %}
+      <details class="publication-context">
+        <summary>{{ pub.context_title | escape }}</summary>
+        <div>{{ pub.context | markdownify }}</div>
+      </details>
+      {% endif %}
       {% if pub.url and pub.url != empty %}<a href="{{ pub.url | escape }}">Paper <span class="outward" aria-hidden="true">→</span></a>{% endif %}
       {% if pub.code_url and pub.code_url != empty %}<a href="{{ pub.code_url | escape }}">Code <span class="outward" aria-hidden="true">→</span></a>{% endif %}
       {% if pub.project_url and pub.project_url != empty %}<a href="{{ pub.project_url | escape }}">Project <span class="outward" aria-hidden="true">→</span></a>{% endif %}

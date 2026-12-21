@@ -7,13 +7,14 @@
   status: "Accepted"
   role: "Sole Author"
   featured: true
+  note: "I introduce a new task for Transformers. The data can identify the dictionary while leaving the decoding rule ambiguous."
   image: "/assets/img/papers/computations.svg"
   image_alt: "Two different computations produce the same sparse code from the same input."
   context_title: "Why dictionary learning?"
   context: |
-    Researchers use [sparse autoencoders (SAEs)](https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html) to learn dictionaries of features from LLM activations. Here, the Transformer itself learns to solve a dictionary learning task.
+    Researchers use [sparse autoencoders (SAEs)](https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html) to learn dictionaries of features from LLM activations. Here, the Transformer sees unlabeled examples from a hidden dictionary and must recover a new signal’s sparse code.
 
-    In my [earlier work](/publications/#dictionary-learning), I asked when the data determine the dictionary. Now I ask whether a correct sparse code tells us how the Transformer computed it.
+    My [earlier work](/publications/#dictionary-learning) asked when the data determine the dictionary. In this task, three decoding rules agree on every noiseless sparse training query. Changing the loss can steer the Transformer toward a different rule.
 
 - id: batch-evidence-acquisition
   title: "Batch Active Evidence Acquisition via Submodular Utility Coverage across Hypotheses"
@@ -28,7 +29,7 @@
   status: "Accepted"
   role: "Corresponding Author"
   featured: true
-  mentoring_note: "I mentored the first author during their Applied Scientist internship."
+  note: "Osman Berke Guney, then an Applied Scientist intern, was the first student I mentored."
   image: "/assets/img/papers/batch-evidence.svg"
   image_alt: "Two of five candidate actions are selected together. Their coverage overlaps, and each action covers additional hypotheses."
   context_title: "Action planning for evidence gathering"
@@ -60,7 +61,10 @@
   year: 2023
   role: "First Author"
   featured: true
-  contribution: "We give geometric conditions under which every global minimizer of our volume objective recovers the dictionary and sparse codes up to permutation and scaling."
+  note: "Our new volume criterion can identify an entire dictionary even with highly correlated atoms."
+  context_title: "What does global identifiability mean?"
+  context: |
+    We minimize the volume of the dictionary subject to an ℓ₁ bound on each row of the coefficient matrix. If the dictionary is invertible and the sparse codes satisfy a geometric condition, every global minimizer recovers both factors up to permutation and scaling.
   image: "/assets/img/papers/dictionary-geometry.svg"
   image_alt: "A polytope lies inside the cube and touches the unit ball only at the coordinate axes."
 

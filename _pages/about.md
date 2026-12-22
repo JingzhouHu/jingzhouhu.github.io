@@ -14,13 +14,13 @@ redirect_from:
 
 <div class="content-section bio" id="about" role="region" aria-labelledby="about-title">
   <h2 id="about-title">About Me</h2>
-  <p>I earned my Ph.D. in Computer Science at the University of Florida, where <a href="https://www.cise.ufl.edu/~kejun/">Prof. Kejun Huang</a> was my advisor. As an undergraduate at Nanjing University, I worked with <a href="https://www.lamda.nju.edu.cn/jiangy/">Prof. Yuan Jiang</a> in the LAMDA Group, founded by <a href="https://cs.nju.edu.cn/zhouzh/">Prof. Zhi-Hua Zhou</a>.</p>
+  <p>I earned my Ph.D. in computer science at the University of Florida. My advisor was <a href="https://www.cise.ufl.edu/~kejun/">Prof. Kejun Huang</a>. I did my undergraduate research with <a href="https://www.lamda.nju.edu.cn/jiangy/">Prof. Yuan Jiang</a> in Nanjing University’s LAMDA Group, founded by <a href="https://cs.nju.edu.cn/zhouzh/">Prof. Zhi-Hua Zhou</a>.</p>
 </div>
 
 <div class="content-section" id="research" role="region" aria-labelledby="research-title">
   <h2 id="research-title">Research</h2>
-  <p>My research is rooted in the theory of <strong>representation learning</strong>. During my Ph.D., I studied <strong>identifiability</strong> in unsupervised learning. I used high-dimensional geometry to understand when matrix factorization can recover hidden structure from data, and nonconvex optimization to develop recovery algorithms.</p>
-  <p>I like exploring how ideas from one area of machine learning can help solve problems in another. My current interests include the <strong>interpretability and reliability</strong> of language models and AI agents. I particularly enjoy using theory to design experiments that distinguish between competing explanations.</p>
+  <p>My Ph.D. research focused on <strong>unsupervised representation learning</strong>, especially <strong>identifiability</strong>. I also worked on nonconvex optimization algorithms.</p>
+  <p>I now study <strong>large language models</strong> and <strong>AI agents</strong>. My recent work includes agent planning and model interpretability.</p>
 </div>
 
 <div class="content-section" id="publications" role="region" aria-labelledby="publications-title">

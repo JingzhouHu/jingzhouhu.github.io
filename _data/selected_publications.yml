@@ -7,14 +7,14 @@
   status: "Accepted"
   role: "Sole Author"
   featured: true
-  note: "I designed a new task for Transformers. Even when the data pin down the dictionary, several decoding rules still fit."
+  note: "I designed a new task for Transformers. The training data can identify the dictionary without uniquely determining the decoding rule."
   image: "/assets/img/papers/computations.svg"
   image_alt: "Two different computations produce the same sparse code from the same input."
   context_title: "Why dictionary learning?"
   context: |
-    Researchers use [sparse autoencoders (SAEs)](https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html) to learn dictionaries of features from LLM activations. I wanted to see how a Transformer itself would handle [dictionary learning](/publications/#dictionary-learning). I gave it unlabeled examples from a hidden dictionary. Its job was to recover the sparse code for a new signal.
+    Researchers use [sparse autoencoders (SAEs)](https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html) to learn dictionaries of features from LLM activations. I wanted to see how a Transformer itself would solve a [dictionary learning](/publications/#dictionary-learning) problem. In this task, the model sees unlabeled examples from an unknown dictionary and predicts the sparse code for a new signal.
 
-    On noise-free examples with sparse codes, all three rules give the same correct answer. A small change to the input can make them disagree. I found that the training loss could change which rule best matched the Transformer’s predictions.
+    Three decoding rules agree on every noiseless training example with a sparse code. I used small input perturbations to tell them apart. The training loss affected which rule best matched the Transformer’s predictions.
 
 - id: batch-evidence-acquisition
   title: "Batch Active Evidence Acquisition via Submodular Utility Coverage across Hypotheses"
@@ -36,7 +36,7 @@
   context: |
     Two tests might tell a doctor much the same thing. A different pair might help narrow down the diagnosis. An AI agent faces a similar choice when deciding which tools to call in parallel.
 
-    We studied this action planning problem in active feature acquisition. Each action reveals one feature. We score the batch one hypothesis at a time. If the batch already covers a hypothesis well, another action adds less to its score.
+    We study this action planning problem in active feature acquisition, where each action reveals one feature. We select actions jointly using a submodular objective. Additional evidence for the same hypothesis yields diminishing returns.
 
 - id: complex-bounded-components
   title: "Complex Bounded Component Analysis: Identifiability and Algorithm"
@@ -47,7 +47,7 @@
   venue: "ICASSP"
   year: 2024
   role: "First Author"
-  contribution: "We show when bounds on signal magnitudes are enough to separate complex signals. Our algorithm needs no separate bounds on the real and imaginary parts."
+  contribution: "We derive an identifiability condition for complex sources with bounded magnitudes. Our algorithm needs no separate bounds on the real and imaginary parts."
   image: "/assets/img/papers/complex-components.svg"
   image_alt: "A disk in the complex plane bounds the magnitude of a source while allowing any phase."
 
@@ -61,10 +61,10 @@
   year: 2023
   role: "First Author"
   featured: true
-  note: "Our volume criterion can identify the entire dictionary, even when some atoms are highly correlated."
+  note: "We establish global identifiability for complete dictionary learning under a geometric condition on the sparse codes."
   context_title: "What does global identifiability mean?"
   context: |
-    We minimize the dictionary’s volume with an ℓ₁ bound on each row of the coefficient matrix. Suppose the dictionary is invertible and the sparse codes satisfy a geometric condition. Then every global minimizer recovers the dictionary and the codes, up to permutation and scaling.
+    We minimize the dictionary’s volume subject to row-wise ℓ₁ constraints on the coefficient matrix. We allow any invertible dictionary, even one with highly correlated atoms. Under our geometric condition on the sparse codes, every global minimizer recovers both factors up to permutation and scaling.
   image: "/assets/img/papers/dictionary-geometry.svg"
   image_alt: "A polytope lies inside the cube and touches the unit ball only at the coordinate axes."
 
@@ -77,6 +77,6 @@
   venue: "ICASSP"
   year: 2023
   role: "First Author"
-  contribution: "We fit the smallest parallelotope that contains all the data. We show when this lets us recover the original signals, even if some corners have no samples."
+  contribution: "We prove identifiability when the mixing matrix has full column rank and the sources are sufficiently scattered. The source bounds can be unknown and asymmetric."
   image: "/assets/img/papers/bounded-components.svg"
   image_alt: "A tight parallelogram encloses a set of samples even though no sample lies at a corner."

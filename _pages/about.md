@@ -19,8 +19,8 @@ redirect_from:
 
 <div class="content-section" id="research" role="region" aria-labelledby="research-title">
   <h2 id="research-title">Research</h2>
-  <p>I study <strong>identifiability</strong> in unsupervised representation learning. During my Ph.D., I used high-dimensional geometry to show when matrix factorization can recover hidden structure from data. I also developed algorithms for this task using nonconvex optimization.</p>
-  <p>My broader interests include the <strong>interpretability</strong> and <strong>reliability</strong> of AI systems, especially language models and agents. I like using theory to design experiments that tell competing explanations apart.</p>
+  <p>My research is rooted in the theory of <strong>representation learning</strong>. During my Ph.D., I studied <strong>identifiability</strong> in unsupervised learning. I used high-dimensional geometry to understand when matrix factorization can recover hidden structure from data, and nonconvex optimization to develop recovery algorithms.</p>
+  <p>I like exploring how ideas from one area of machine learning can help solve problems in another. My current interests include the <strong>interpretability and reliability</strong> of language models and AI agents. I particularly enjoy using theory to design experiments that distinguish between competing explanations.</p>
 </div>
 
 <div class="content-section" id="publications" role="region" aria-labelledby="publications-title">

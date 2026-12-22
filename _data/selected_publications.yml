@@ -7,14 +7,14 @@
   status: "Accepted"
   role: "Sole Author"
   featured: true
-  note: "I introduce a new task for Transformers. The data can identify the dictionary while leaving the decoding rule ambiguous."
+  note: "I designed a new task for Transformers. Even when the data pin down the dictionary, several decoding rules still fit."
   image: "/assets/img/papers/computations.svg"
   image_alt: "Two different computations produce the same sparse code from the same input."
   context_title: "Why dictionary learning?"
   context: |
-    Researchers use [sparse autoencoders (SAEs)](https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html) to learn dictionaries of features from LLM activations. Here, the Transformer sees unlabeled examples from a hidden dictionary and must recover a new signal’s sparse code.
+    Researchers use [sparse autoencoders (SAEs)](https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html) to learn dictionaries of features from LLM activations. I wanted to see how a Transformer itself would handle [dictionary learning](/publications/#dictionary-learning). I gave it unlabeled examples from a hidden dictionary. Its job was to recover the sparse code for a new signal.
 
-    My [earlier work](/publications/#dictionary-learning) asked when the data determine the dictionary. In this task, three decoding rules agree on every noiseless sparse training query. Changing the loss can steer the Transformer toward a different rule.
+    On noise-free examples with sparse codes, all three rules give the same correct answer. A small change to the input can make them disagree. I found that the training loss could change which rule best matched the Transformer’s predictions.
 
 - id: batch-evidence-acquisition
   title: "Batch Active Evidence Acquisition via Submodular Utility Coverage across Hypotheses"
@@ -29,14 +29,14 @@
   status: "Accepted"
   role: "Corresponding Author"
   featured: true
-  note: "Osman Berke Guney, then an Applied Scientist intern, was the first student I mentored."
+  note: "Osman was the first student I mentored. This paper grew out of his internship as an applied scientist."
   image: "/assets/img/papers/batch-evidence.svg"
-  image_alt: "Two of five candidate actions are selected together. Their coverage overlaps, and each action covers additional hypotheses."
-  context_title: "Action planning for evidence gathering"
+  image_alt: "The two selected actions cover some of the same hypotheses. Each also covers hypotheses the other misses."
+  context_title: "Which actions should we take together?"
   context: |
-    How should we choose a set of actions that provide complementary evidence?
+    Two tests might tell a doctor much the same thing. A different pair might help narrow down the diagnosis. An AI agent faces a similar choice when deciding which tools to call in parallel.
 
-    A doctor may choose which medical tests to order together. An AI agent may decide which tools to call in parallel. We study this problem through active feature acquisition, where each action reveals the value of one feature.
+    We studied this action planning problem in active feature acquisition. Each action reveals one feature. We score the batch one hypothesis at a time. If the batch already covers a hypothesis well, another action adds less to its score.
 
 - id: complex-bounded-components
   title: "Complex Bounded Component Analysis: Identifiability and Algorithm"
@@ -47,7 +47,7 @@
   venue: "ICASSP"
   year: 2024
   role: "First Author"
-  contribution: "We give conditions and an algorithm for separating complex signals using bounds on their magnitudes. We do not need separate bounds on the real and imaginary parts."
+  contribution: "We show when bounds on signal magnitudes are enough to separate complex signals. Our algorithm needs no separate bounds on the real and imaginary parts."
   image: "/assets/img/papers/complex-components.svg"
   image_alt: "A disk in the complex plane bounds the magnitude of a source while allowing any phase."
 
@@ -61,10 +61,10 @@
   year: 2023
   role: "First Author"
   featured: true
-  note: "Our new volume criterion can identify an entire dictionary even with highly correlated atoms."
+  note: "Our volume criterion can identify the entire dictionary, even when some atoms are highly correlated."
   context_title: "What does global identifiability mean?"
   context: |
-    We minimize the volume of the dictionary subject to an ℓ₁ bound on each row of the coefficient matrix. If the dictionary is invertible and the sparse codes satisfy a geometric condition, every global minimizer recovers both factors up to permutation and scaling.
+    We minimize the dictionary’s volume with an ℓ₁ bound on each row of the coefficient matrix. Suppose the dictionary is invertible and the sparse codes satisfy a geometric condition. Then every global minimizer recovers the dictionary and the codes, up to permutation and scaling.
   image: "/assets/img/papers/dictionary-geometry.svg"
   image_alt: "A polytope lies inside the cube and touches the unit ball only at the coordinate axes."
 
@@ -77,6 +77,6 @@
   venue: "ICASSP"
   year: 2023
   role: "First Author"
-  contribution: "We show when the smallest parallelotope enclosing the data reveals the original signals. This can work even without samples at every corner."
+  contribution: "We fit the smallest parallelotope that contains all the data. We show when this lets us recover the original signals, even if some corners have no samples."
   image: "/assets/img/papers/bounded-components.svg"
   image_alt: "A tight parallelogram encloses a set of samples even though no sample lies at a corner."
